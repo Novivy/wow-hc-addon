@@ -27,6 +27,7 @@ Events.lua
 GroupFinder.lua
 GuildBank.lua
 ExtraAuras.lua
+TargetExtraAuras.lua
 MinimapButton.lua
 AchievementHelpers.lua
 Legacy\LegacyArt.lua

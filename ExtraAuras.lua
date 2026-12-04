@@ -10,7 +10,7 @@ if RETAIL ~= 1 or not hooksecurefunc or not UnitAura or not AuraButton_Update or
 end
 
 local EXTRA_BUFF_LAST = 80   -- BuffButton33 .. BuffButton80
-local EXTRA_DEBUFF_LAST = 40 -- DebuffButton17 .. DebuffButton40
+local EXTRA_DEBUFF_LAST = 80 -- DebuffButton17 .. DebuffButton80
 
 local function UpdateExtraAuras()
     -- Buffs past the 32 Blizzard draws, on the same grid (rows of BUFFS_PER_ROW, right to left)
